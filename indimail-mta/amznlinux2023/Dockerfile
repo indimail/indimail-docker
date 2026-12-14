@@ -45,7 +45,6 @@ RUN export HOSTNAME=indimail.org \
 		lsof \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail-auth \
 		indimail-access \
 		indimail-utils \

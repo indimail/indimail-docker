@@ -61,7 +61,6 @@ RUN export HOSTNAME=indimail.org \
 	&& dnf -y install \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail \
 		indimail-auth \
 		indimail-access \
