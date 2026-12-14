@@ -48,7 +48,7 @@ RUN export HOSTNAME=indimail.org \
 		cd ..; \
 		for i in altermime-x ripmime-x mpack-x flash-x fortune-x \
 			pam-multi-x bogofilter-wordlist-x courier-imap-x indimail-spamfilter-x \
-			fetchmail-x logalert-x procmail-x; do cd $i; ./default.configure; make && make install-strip;cd ..; done; \
+			fetchmail-x logalert-x; do cd $i; ./default.configure; make && make install-strip;cd ..; done; \
 		# configure indimail-mta ###############################
 		cd /usr/local/srctmp/indimail-mta/indimail-mta-x; \
 		./create_services --add-boot; \
