@@ -19,7 +19,7 @@ RUN export HOSTNAME=indimail.org MYSQL_SOCKET=/run/mysqld/mysqld.sock \
 		flex xmlto bison perl-podlators \
 		gcc gcc-g++ autoconf automake libtool bzip2 tcl tk \
 		pkgconf libgcrypt-devel mysql-devel mysql-libs gettext-devel libgcrypt-devel \
-		openssl-devel openldap-devel ncurses-devel gdbm-devel pcre-devel pcre2-devel \
+		openssl-devel openldap-devel ncurses-devel gdbm-devel pcre2-devel \
 		libdb-devel pam-devel krb5-devel libev-devel libsodium-devel libidn-devel \
 		libidn2-devel readline-devel tcl-devel tk-devel perl-Authen-SASL \
 		perl-Digest-HMAC perl-Digest-SHA perl-Net-SSLeay \
