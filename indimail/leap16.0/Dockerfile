@@ -58,7 +58,6 @@ RUN export HOSTNAME=indimail.org MYSQL_SOCKET=/run/mysqld/mysqld.sock \
 	&& zypper --non-interactive --gpg-auto-import-keys install \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail \
 		indimail-access \
 		indimail-auth \
