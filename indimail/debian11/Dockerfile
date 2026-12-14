@@ -49,7 +49,6 @@ RUN export HOSTNAME=indimail.org DEBIAN_FRONTEND=noninteractive \
 		vim \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail \
 		indimail-auth \
 		indimail-access \
