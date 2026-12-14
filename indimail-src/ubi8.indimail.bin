@@ -57,7 +57,7 @@ RUN export HOSTNAME=indimail.org DEBIAN_FRONTEND=noninteractive \
 		cd /usr/local/srctmp/indimail-virtualdomains; \
 		for i in indimail-x altermime-x ripmime-x mpack-x flash-x fortune-x pam-multi-x \
 			bogofilter-wordlist-x courier-imap-x indimail-spamfilter-x \
-			nssd-x fetchmail-x logalert-x procmail-x; do cd $i; \
+			nssd-x fetchmail-x logalert-x; do cd $i; \
 			./default.configure; make && make install-strip;cd ..; done; \
 		# configure indimail-mta ###############################
 		cd /usr/local/srctmp/indimail-mta/indimail-mta-x; \

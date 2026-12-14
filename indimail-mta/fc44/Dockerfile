@@ -49,7 +49,6 @@ RUN export HOSTNAME=indimail.org \
 		deltarpm \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail-auth \
 		indimail-access \
 		indimail-utils \
