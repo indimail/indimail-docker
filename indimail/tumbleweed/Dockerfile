@@ -58,7 +58,6 @@ RUN export HOSTNAME=indimail.org \
 	&& zypper --non-interactive --gpg-auto-import-keys install \
 		indimail-mta \
 		logalert \
-		procmail \
 		indimail \
 		indimail-auth \
 		indimail-access \
