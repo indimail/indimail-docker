@@ -75,8 +75,7 @@ tag|OS Distribution|indimai-mta|indimail|webmail
 ----|--------------|-----------|--------|-------
 jammy|Ubuntu 22.04|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-jammy.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-jammy.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-jammy.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-jammy.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-jammy.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-jammy.yml)
 noble|Ubuntu 24.04|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-noble.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-noble.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-noble.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-noble.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-noble.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-noble.yml)
-focal|Ubuntu 26.04|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-resolute.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-resolute.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-resolute.yml)
-debian11|Debian11|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian11.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian11.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian11.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian11.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian11.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian11.yml)
+resolute|Ubuntu 26.04|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-resolute.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-resolute.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-resolute.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-resolute.yml)
 debian12|Debian12|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian12.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian12.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian12.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian12.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian12.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian12.yml)
 debian13|Debian13|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian13.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-debian13.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian13.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-debian13.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian13.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-debian13.yml)
 Tumbleweed|openSUSE Tumbleweed|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-tumbleweed.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-tumbleweed.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-tumbleweed.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-tumbleweed.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-tumbleweed.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-tumbleweed.yml)
@@ -86,8 +85,8 @@ almalinux8|Alma Linux 8|[![ghcr build status](https://github.com/indimail/indima
 almalinux9|Alma Linux 9|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-almalinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-almalinux9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-almalinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-almalinux9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-almalinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-almalinux9.yml)
 rockylinux8|Rocky Linux 8|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-rockylinux8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-rockylinux8.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-rockylinux8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-rockylinux8.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-rockylinux8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-rockylinux8.yml)
 rockylinux9|Rocky Linux 9|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-rockylinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-rockylinux9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-rockylinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-rockylinux9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-rockylinux9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-rockylinux9.yml)
-fc43|Fedora Core 43|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc43.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc43.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc43.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc43.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc43.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc43.yml)
 fc44|Fedora Core 44|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc44.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc44.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc44.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc44.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc44.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc44.yml)
+fc45|Fedora Core 45|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc45.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fc45.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc45.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fc45.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc45.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fc45.yml)
 
 **Runtime Container images built from indimail, indimail-mta packages from [copr](https://copr.fedorainfracloud.org/coprs/cprogrammer/indimail/)**
 
@@ -110,16 +109,14 @@ gentoo|Gentoo|[![ghcr build status](https://github.com/indimail/indimail-docker/
 archlinux|Arch Linux|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-archlinux.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-archlinux.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-archlinux.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-archlinux.yml)|TODO|[![indimail-src:archlinux container image](https://github.com/indimail/indimail-docker/actions/workflows/src-archlinux.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-archlinux.yml)
 ubi8|Redhat ubi8|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-ubi8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-ubi8.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-ubi8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-ubi8.yml)|TODO|[![indimail-src:ubi8 container image](https://github.com/indimail/indimail-docker/actions/workflows/src-ubi8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-ubi8.yml)
 ubi9|Redhat ubi9|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-ubi9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-ubi9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-ubi9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-ubi9.yml)|TODO|[![indimail-src:ubi9 container image](https://github.com/indimail/indimail-docker/actions/workflows/src-ubi9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-ubi9.yml)
-stream8|CentOS Stream 8|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-stream8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-stream8.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-stream8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-stream8.yml)|[![indimail-web:stream8 container image](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-stream8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-stream8.yml)|[![indimail-src:stream8 container image](https://github.com/indimail/indimail-docker/actions/workflows/src-stream8.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-stream8.yml)
-stream9|CentOS Stream 9|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-stream9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-stream9.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-stream9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-stream9.yml)|[![indimail-web:stream9 container image](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-stream9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-stream9.yml)|[![indimail-src:stream9 container image](https://github.com/indimail/indimail-docker/actions/workflows/src-stream9.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-stream9.yml)
 fedora|lastest Fedora|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fedora.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-mta-fedora.yml)|[![ghcr build status](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fedora.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-fedora.yml)|[![indimail-web:fedora container image](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fedora.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/indimail-web-fedora.yml)|[![indimail-src:fedora container image](https://github.com/indimail/indimail-docker/actions/workflows/src-fedora.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/src-fedora.yml)
 
 
 Let's say you want to use the **indimail** image and CentOS8
 
 ```
-$ podman pull ghcr.io/indimail/indimail:stream8
-Trying to pull ghcr.io/indimail/indimail:stream8...
+$ podman pull ghcr.io/indimail/indimail:ubi8
+Trying to pull ghcr.io/indimail/indimail:ubi8...
 Getting image source signatures
 Copying blob 6910e5a164f7 skipped: already exists  
 Copying blob 9c29f394b0db done  
@@ -134,10 +131,14 @@ e543dee69ab797c3a496295c96228265c45f5d221718a24ed8d230c5d79f943f
 You can list the image using the `podman images` command
 
 ```
-$ podman images
-REPOSITORY                       TAG          IMAGE ID       CREATED        SIZE
-ghcr.io/indimail/indimail        stream8      e543dee69ab7   38 hours ago   1.03 GB
-ghcr.io/indimail/indimail        fc41         a5266643441b   4 days ago     1.13 GB
+REPOSITORY                                    TAG                      IMAGE ID      CREATED       SIZE
+docker.io/cprogrammer/indimail-src            fedora                   2161fcc50483  14 hours ago  1.57 GB
+container-registry.oracle.com/os/oraclelinux  8                        7f4b318c3ca7  3 months ago  259 MB
+docker.io/cprogrammer/indimail-mta            rockylinux8              3e2aed2a461c  5 months ago  810 MB
+docker.io/library/almalinux                   8                        c1e2767a049b  6 months ago  198 MB
+quay.io/rockylinux/rockylinux                 9                        686e4558d0a5  6 months ago  244 MB
+registry.access.redhat.com/ubi8/ubi-init      latest                   441f897bc50b  7 months ago  225 MB
+quay.io/rockylinux/rockylinux                 8                        fcc573d8a467  2 years ago   204 MB
 ```
 
 ## Start the podman container
@@ -174,7 +175,7 @@ You can combine the pull and run in a single command. Below are 3 use cases of i
 
    $ podman run -v /sys/fs/cgroup:/sys/fs/cgroup:ro \
        --privileged -d --rm -h indimail.org --name indimail \
-       cprogrammer/indimail:stream8 /usr/lib/systemd/systemd
+       cprogrammer/indimail:ubi8 /usr/lib/systemd/systemd
 
    # Connect to the above container
    $ podman exec -ti indimail bash
@@ -186,7 +187,7 @@ You can combine the pull and run in a single command. Below are 3 use cases of i
    NOTE: You need to give /bin/bash in the below command
 
    $ podman run -it --rm -h indimail.org --name indimail \
-       ghcr.io/indimail/indimail:stream8 /bin/bash
+       ghcr.io/indimail/indimail:ubi8 /bin/bash
 
    # Start indimail in the above container
    indimail.org:(root) / > /usr/libexec/indimail/svscanboot &
@@ -201,7 +202,7 @@ You can combine the pull and run in a single command. Below are 3 use cases of i
    docker-entrypoint(8)
 
    $ podman run -d --rm -h indimail.org --name indimail \
-     ghcr.io/indimail/indimail:stream8
+     ghcr.io/indimail/indimail:ubi8
 
    # Connect to the above container
    $ podman exec -ti indimail bash
@@ -386,7 +387,7 @@ So what if you wanted to restrict a volume to a specific container only? Well, t
 ```
 $ podman ps
 CONTAINER ID  IMAGE                                   COMMAND   CREATED             STATUS                 PORTS  NAMES
-0deab2154ef8  ghcr.io/indimail/indimail:stream8  indimail  About a minute ago  Up About a minute ago         indimail
+0deab2154ef8  ghcr.io/indimail/indimail:ubi8          indimail  About a minute ago  Up About a minute ago         indimail
 ```
 
 ## Execute an interactive shell in the container
@@ -773,8 +774,7 @@ Storing signatures
 $ podman images
 REPOSITORY                       TAG          IMAGE ID       CREATED          SIZE
 localhost/mycontainer            latest       7bcf4b2ff83e   53 seconds ago   1.16 GB
-ghcr.io/indimail/indimail        stream8      e543dee69ab7   39 hours ago     1.03 GB
-ghcr.io/indimail/indimail        fc41         a5266643441b   4 days ago       1.13 GB
+ghcr.io/indimail/indimail        fc45         a5266643441b   4 days ago       1.13 GB
 ```
 
 The original container is now longer needed to run. We can stop it and remove the image from memory
@@ -882,7 +882,6 @@ You can use the docker images or podman images command to list the container ima
 
 $ podman images
 REPOSITORY                                 TAG         IMAGE ID      CREATED         SIZE
-ghcr.io/indimail/indimail-mta              stream8     108c6e83242e  2 hours ago     717 MB
 ghcr.io/indimail/indimail                  alpine      62f9d0d95427  15 hours ago    468 MB
 localhost/indimail                         alpine      62f9d0d95427  15 hours ago    468 MB
 ghcr.io/indimail/indimail-mta              alpine      0dffb4b398af  28 hours ago    404 MB
@@ -892,7 +891,6 @@ localhost/tinydnssec                       alpine      dc1c37c76a50  41 hours ag
 registry.access.redhat.com/rhel7           latest      538460c14d75  2 weeks ago     216 MB
 localhost/indimail-mta                     tumbleweed  999a86c2bc61  2 weeks ago     413 MB
 localhost/indimail-mta                     debian13    f3a8194282d7  3 weeks ago     306 MB
-registry.opensuse.org/opensuse/leap        latest      accc3d285fe7  4 weeks ago     108 MB
 docker.io/library/almalinux                8           7a497d63e726  4 weeks ago     216 MB
 docker.io/library/debian                   10          7a4951775d15  5 weeks ago     119 MB
 docker.io/library/alpine                   latest      d4ff818577bc  6 weeks ago     5.87 MB
@@ -905,8 +903,6 @@ k8s.gcr.io/pause                           3.5         ed210e3e4a5b  4 months ag
 registry.opensuse.org/opensuse/tumbleweed  latest      cdd77ba4b087  4 months ago    94.7 MB
 docker.io/library/oraclelinux              8           f4a1f2c861ca  6 months ago    436 MB
 docker.io/library/ubuntu                   resolute    f643c72bc252  8 months ago    75.3 MB
-docker.io/library/ubuntu                   bionic      2c047404e52d  8 months ago    65.6 MB
-docker.io/library/fedora                   41          b3048463dcef  8 months ago    181 MB
 docker.io/opensuse/tumbleweed              latest      2eac6045a15c  8 months ago    93.4 MB
 ```
 
@@ -1038,18 +1034,18 @@ Another advice would be to avoid Redhat images. Use the Rockylinux, Almalinux im
 This repository also has build scripts that help in generating docker/podman images. These are the main scripts for building docker/podman images for indimail, indimail-mta, indimail-web. They build and push the images to [hub.docker.com](https://hub.docker.com/u/cprogrammer)
 
 The recommended steps are
-1. run buildall-bin-from-obs.yml to build indimail, indimail-mta packages for packages availabe on OpenSUSE Build Service. This are almalinux8, almalinux9, jammy, noble, resolute, debian11, debian12, debian13, fc44, fc43, leap16.0, oracle8, rockylinux8, rockylinux9, tumbleweed.
+1. run buildall-bin-from-obs.yml to build indimail, indimail-mta packages for packages availabe on OpenSUSE Build Service. This are almalinux8, almalinux9, jammy, noble, resolute, debian12, debian13, fc45, fc44, leap16.0, oracle8, rockylinux8, rockylinux9, tumbleweed.
 2. run buildall-bin-from-src when indimail, indimail-mta sources are updated or when a new distribution is added
-3. run buildall-src-image occasionaly. This will build intermediate base images having development and other packages needed to build the indimail, indimail-mta packages. This is done only for alpine, archlinux, gentoo, ubi8, centos-stream8, centos-stream9. Once you have the intermediate base images you can run buildall-bin-from-src as and when indimail, indimail-mta sources are updated.
+3. run buildall-src-image occasionaly. This will build intermediate base images having development and other packages needed to build the indimail, indimail-mta packages. This is done only for alpine, archlinux, gentoo, ubi8. Once you have the intermediate base images you can run buildall-bin-from-src as and when indimail, indimail-mta sources are updated.
 
 Name|Purpose|Status
 ----|-------|------
-[buildall-bin-from-obs.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml)|Build deployable indimail/indimail-mta docker/podman images by installing rpm/deb from open build service. This excludes alpine archlinux gentoo ubi8 centos8-stream centos9-stream|[![buildall-bin push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml)
-[buildall-bin-from-src.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml)|Build deployable indimail/indimail-mta images for alpine, archlinux, gentoo, ubi8, centos8-stream, centos9-stream using images from buildall-src-image.yml. This builds only the indimail, indimail-mta packages. The base packages were already built by buildall-src-image.yml. This should be used as and when indimail-mta, indimail-mta sources are modified.|[![build-bin-from-src push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml)
-[buildall-web-from-obs.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml)|Build deployable webmail docker images. This excludes alpine archlinux gentoo ubi8 centos8-stream centos9-stream|[![buildall-web push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml)
+[buildall-bin-from-obs.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml)|Build deployable indimail/indimail-mta docker/podman images by installing rpm/deb from open build service. This excludes alpine archlinux gentoo ubi8|[![buildall-bin push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-obs.yml)
+[buildall-bin-from-src.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml)|Build deployable indimail/indimail-mta images for alpine, archlinux, gentoo, ubi8 using images from buildall-src-image.yml. This builds only the indimail, indimail-mta packages. The base packages were already built by buildall-src-image.yml. This should be used as and when indimail-mta, indimail-mta sources are modified.|[![build-bin-from-src push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-bin-from-src.yml)
+[buildall-web-from-obs.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml)|Build deployable webmail docker images. This excludes alpine archlinux gentoo ubi8|[![buildall-web push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-web-from-obs.yml)
 [build-single-src.yml](https://github.com/indimail/indimail-docker/actions/workflows/build-single-src.yml)|Requires Dockerfile ending with .src extension in indimail-src directory. Builds an intermediate base images for a single distribution from github sources. This can be used by build-single-bin-from-src to reduce build times. This will have all base packages built and installed. This should be used once in a while to keep upto date with the base OS.|[![build-single-src push script](https://github.com/indimail/indimail-docker/actions/workflows/build-single-src.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/build-single-src.yml)
 [build-single-bin.yml](https://github.com/indimail/indimail-docker/actions/workflows/build-single-bin.yml)|Requires Dockerfile ending with .bin extension in indimail-src directory. Builds deployable images for a single distribution. This requires source docker image to be pre-built.|[![build-single-bin push script](https://github.com/indimail/indimail-docker/actions/workflows/build-single-bin.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/build-single-bin.yml)
-[buildall-src-image.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml)|Build intermediate base images for alpine, archlinux, gentoo, ubi8, centos8-stream, centos9-stream from github sources. This can be used by buildall-bin-from-src to reduce build times. This has high build times as packages (all for gentoo) are downloaded and built from source. This has all base packages built and installed. This should be used once in a while to keep upto date with the base OS.|[![build-indimail-src push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml)
+[buildall-src-image.yml](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml)|Build intermediate base images for alpine, archlinux, gentoo, ubi8 from github sources. This can be used by buildall-bin-from-src to reduce build times. This has high build times as packages (all for gentoo) are downloaded and built from source. This has all base packages built and installed. This should be used once in a while to keep upto date with the base OS.|[![build-indimail-src push script](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml/badge.svg)](https://github.com/indimail/indimail-docker/actions/workflows/buildall-src-image.yml)
 
 You can run the above scripts if you clone this repository. To authenticate with docker container registry and github container registry you need to set two personal access tokens - `DOCKER_PAT` for docker registry and `GHCR_TOKEN` for github container registry. Read [this](https://gist.github.com/yokawasa/841b6db379aa68b2859846da84a9643c) and [this](https://docs.docker.com/docker-hub/access-tokens/) to learn how to create Personal Access Tokens (PAT) for github and docker container registries. Once you have generated PATs for your repository you need to enter add them to our repository secrets by clicking github Settings --> Secrets and variables --> Actions for your repository.
 
@@ -1061,7 +1057,7 @@ All images on the docker.io and ghcr.io are now tested using the [testdocker scr
 
 *Built using indimail binary packages*
 
-Build Date: Sat, 11 Jul 2026 (Testing not yet started)
+Build Date: Tue, 15 Dec 2026 (Testing not yet started)
 
 Image|indimail-mta|virtualdomains|webmail
 -----|------------|--------------|-------
@@ -1071,16 +1067,14 @@ oracle8|NO|NO|NO
 oracle9|NO|NO|NO
 rockylinux8|NO|NO|NO
 rockylinux9|NO|NO|NO
-stream8|NO|NO|NO
-stream9|NO|NO|NO
-fc43|NO|NO|NO
 fc44|NO|NO|NO
+fc45|NO|NO|NO
 leap16.0|NO|NO|NO
 amznlinux2023|NO|NO|NO
 mageia8|NO|NO|NA
 mageia9|NO|NO|NA
-debian11|NO|NO|NO
 debian12|NO|NO|NO
+debian13|NO|NO|NO
 jammy|NO|NO|NO
 noble|NO|NO|NO
 resolute|NO|NO|NO
